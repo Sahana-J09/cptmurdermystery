@@ -1,0 +1,63 @@
+/* a minimalist set of CSS resets */
+
+/* default to border-box */
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+}
+
+*, *:before, *:after {
+  box-sizing: inherit;
+}
+
+h1, p {
+  color: white;
+}
+
+/* adjust typography defaults */
+body {
+  margin: 1rem;
+  font-family: sans-serif;
+  line-height: 1.5;
+}
+
+#startgame {
+  background:#6a5858;
+  color: #ffffff;
+  font-size: 30px;
+  position: absolute;
+  top: 35%;
+  left: 45%;
+}
+
+#title{
+  font-size: 60px;
+  position: absolute;
+  top: 20%;
+  left: 33%;
+}
+
+#background {
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+}
+
+@font-face {
+  font-family: 'Kings';
+  src: url('Kings-Regular.ttf') format('truetype');
+}
+
+.custom-text {
+  font-family: 'Kings', sans-serif;
+}
+
+/* images and videos max out at full width */
+img,
+video {
+  height: auto;
+  max-width: 100%;
+}

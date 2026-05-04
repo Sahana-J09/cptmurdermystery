@@ -1,0 +1,12 @@
+#suspect {
+  background-color: #ccddff;
+}
+
+@font-face {
+  font-family: 'Kings';
+  src: url('Kings-Regular.ttf') format('truetype');
+}
+
+.custom-font {
+  font-family: 'Kings', sans-serif;
+}

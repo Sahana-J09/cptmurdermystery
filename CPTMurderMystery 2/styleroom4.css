@@ -1,0 +1,92 @@
+/* style for room 4 */
+button {
+  font-size: 35px;
+  position: absolute;
+  z-index: 50;
+  color: whitesmoke;
+  background-color: sienna;
+}
+#library {
+  margin: 0;
+  padding: 0;
+  size: cover;
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+}
+
+
+#back {
+  font-size: 35px;
+  position: absolute;
+  z-index: 50;
+  color: whitesmoke;
+  background-color: sienna;
+  padding: 5px 20px 3px 15px;
+}
+
+@font-face {
+  font-family: 'Kings';
+  src: url('Kings-Regular.ttf') format('truetype');
+}
+
+.custom-text {
+  font-family: 'Kings', sans-serif;
+}
+
+#books {
+  position: absolute;
+  z-index: 100;
+  top: 59%;
+  left: 55%;
+}
+
+#chandelier {
+  position: absolute;
+  z-index: 100;
+  top: 12%;
+  left: 25%;
+}
+
+#shelf {
+  position: absolute;
+  z-index: 100;
+  top: 12%;
+  left: 55%;
+}
+
+#box {
+  position: absolute;
+  z-index: 100;
+  top: 52%;
+  left: 25%;
+}
+
+.clutter {
+  position: relative;
+  width: 100vw;
+  height: 100vh;
+}
+
+#room4Let {
+  font-size: 50px;
+  position: absolute;
+  z-index: 50;
+  color: white;
+  top: 15%;
+  left: 10%;
+}
+#directions {
+  left: 500px;
+}
+#scroll {
+  display: none; /* Initially hidden */
+  position: absolute;
+  top: 20%;
+  left: 35%;
+  z-index: 500;
+  padding: 10px;
+}

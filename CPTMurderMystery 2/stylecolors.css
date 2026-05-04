@@ -1,0 +1,47 @@
+#red {
+  background-color: #f57575;
+}
+
+#pink {
+  background-color: #ffb3d1;
+}
+
+#blue {
+  background-color: #b3d4ff;
+}
+
+#white {
+  background-color: #edeff3;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 20px;
+  /* Slightly smaller base font size */
+  background-color: #231709;
+}
+
+html {
+  box-sizing: border-box;
+  font-size: 20px;
+  background-color: #231709;
+}
+
+button {
+  font-size: 35px;
+  position: absolute;
+  z-index: 50;
+  color: whitesmoke;
+  background-color: sienna;
+  padding: 10px 30px;
+  bottom: 20px;
+  left: 20px;
+  width: 250px;
+  height: auto;
+  text-align: center;
+  box-sizing: border-box;
+}
+
+p {
+ color: white;
+}

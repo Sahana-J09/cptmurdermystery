@@ -1,0 +1,106 @@
+/* --------------------------------- general ---------------------------------*/
+
+html {
+  box-sizing: border-box;
+  font-size: 16px;
+  background-color: #231709;
+}
+
+img {
+/*   border: 5px solid #777777; */
+  position: absolute;
+}
+
+/* --------------------------------- buttons ---------------------------------*/
+
+button {
+  font-size: 35px;
+  position: absolute;
+  z-index: 50;
+  color: whitesmoke;
+  background-color: sienna;
+}
+#back {
+  padding: 5px 10px 0px 5px;
+}
+
+#directions {
+  left: 120px;
+}
+
+#entercode {
+  position: absolute;
+  left: 320px;
+  z-index: 51;
+}
+
+#resetWord {
+  left: 520px;
+}
+
+/* --------------------------------- scroll ---------------------------------*/
+
+#scroll {
+  display: none; /* Initially hidden */
+  position: absolute;
+  top: 20%;
+  left: 35%;
+  z-index: 20;
+  padding: 10px;
+}
+
+
+/* ---------- DELETE BEFORE FINAL GAME - ONLY FOR TESTING PURPOSES ----------*/
+
+#answer {
+  position:absolute;
+  top: 2%;
+  left: 50%;
+  font-size: 1px;
+}
+
+/* --------------------------------- rooms ---------------------------------*/
+
+
+#bathroom {
+  top: 15%;
+  left: 3%;
+}
+
+#kitchen {
+  top: 15%;
+  left: 34.5%;
+}
+
+#study {
+  top: 15%;
+  left: 66%;
+}
+
+#library {
+  top: 50%;
+  left: 18.75%;
+}
+
+#bedroom {
+  top: 50%;
+  left: 50.5%;
+}
+#count {
+  color: white;
+  position: absolute;
+  top:90%;
+  left: 45%;
+}
+
+/* --------------------------------- font ---------------------------------*/
+
+@font-face {
+  font-family: 'Kings';
+  src: url('Kings-Regular.ttf') format('truetype');
+}
+
+.custom-text {
+  font-family: 'Kings', sans-serif;
+}
+

@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Decode</title>
+  <link rel="stylesheet" href="styleDecoder.css">
+</head>
+  <script src="script.js"></script>
+<body>
+
+<h2>Decoder</h2>
+<p>Decode the code word: <strong id="word">Mystery Word</strong></p>
+<p>Use A=1, B=2, ..., Z=26</p>
+
+<input id="cipherInput" type="text" placeholder="e.g. 8 5 12 12 15">
+<br>
+<button  id="decodeBtn">Decode</button>
+<button  onclick="goToNextPage('escape.html')" id="escapeButton" class = "custom-text">ESCAPE</button>
+  <button onclick="goToNextPage('gamepage.html')" class="custom-text" id="back">Back</button>
+  <p>Type in the numbers that correspond to each letter of the alphabet, with a space seperating each number. If you think you have the correct decoded message, press on the "decoded" button to check.</p>
+
+<div id="message"></div>
+  
+  <button id="alphabetButton" class="custom-text">
+    HINT
+  </button>
+  <div id="alphabetTable">
+</body>
+</html>

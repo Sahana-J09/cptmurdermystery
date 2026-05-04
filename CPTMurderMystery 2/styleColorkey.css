@@ -1,0 +1,71 @@
+html {
+  box-sizing: border-box;
+  font-size: 20px; /* Slightly smaller base font size */
+  background-color: #231709;
+}
+
+body {
+  color: #ffffff;
+  font-family: 'Georgia', serif;
+  text-align: center;
+  padding: 120px; /* Reduced padding */
+}
+
+img {
+  position: absolute;
+}
+
+button {
+  font-size: 50px; /* Slightly smaller button text size */
+  position: absolute;
+  z-index: 50;
+  color: whitesmoke;
+  background-color: sienna;
+  padding: 15px 30px; /* Slightly reduced padding */
+}
+
+#back {
+  padding: 8px 16px 0px 8px; /* Reduced padding */
+  position: absolute;
+  top: 0;
+  left: 0;
+  z-index: 50;
+  font-size: 30px; /* Slightly smaller font size for back button */
+}
+
+.key {
+  display: inline-block;
+  width: 120px; /* Slightly smaller size */
+  height: 120px; /* Slightly smaller size */
+  margin: 15px; /* Reduced margin */
+  border-radius: 12px; /* Slightly smaller border radius */
+  line-height: 120px; /* Adjusted to center text */
+  color: white;
+  font-weight: bold;
+  cursor: pointer;
+  user-select: none;
+  font-size: 1.8em; /* Slightly smaller font size inside the key */
+}
+
+.selected {
+  border: 5px solid black; /* Reduced border thickness */
+}
+
+#keys {
+  margin-top: 50px; /* Reduced margin */
+}
+
+#displayResult {
+  margin-top: 50px; /* Reduced margin */
+  font-size: 1.8em; /* Slightly smaller font size */
+  font-weight: bold;
+}
+
+@font-face {
+  font-family: 'Kings';
+  src: url('Kings-Regular.ttf') format('truetype');
+}
+
+.custom-text {
+  font-family: 'Kings', sans-serif;
+}

@@ -1,0 +1,25 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Color Lock Puzzle</title>
+  <link rel="stylesheet" href="styleColorkey.css" />
+</head>
+<script src = "script.js"></script>
+<body>
+
+<h2>Pick 2 Keys to Unlock the Door </h2>
+
+<div id="keys">
+  <div class="key" style="background-color: red;" data-color="Red">Red</div>
+  <div class="key" style="background-color: blue;" data-color="Blue">Blue</div>
+  <div class="key" style="background-color: green;" data-color="Green">Green</div>
+  <div class="key" style="background-color: gold;" data-color="Yellow">Yellow</div>
+</div>
+<div id="displayResult"></div>
+  <div id = "killerContainer"></div>
+  <button onclick="goToNextPage('escape.html')" id="back" class="custom-text">
+    Back
+  </button>
+  <p>Now, you must figure out the secret combination between two of these keys to unlock the final door to the room where the killer is currently hiding. Click on two of the colors to see if you are correct. </p>
+</body>
+</html>

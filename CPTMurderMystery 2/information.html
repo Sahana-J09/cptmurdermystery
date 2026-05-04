@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <script src="script.js" defer></script>
+  <img src="mspink.jpg" alt="character1" id="character1" width="24%" height="20%" left="0%" top=0%>
+  <img src="ladyred.jpg" alt="character2" id="character2" width="24%" height="20%" left="25%" top=0%>
+  <img src="sirblue.jpg" alt="character3" id="character3" width="24%" height="20%" left="50%" top=0%>
+  <img src="traveler.jpg" alt="character4" id="character4" width="24%" height="20%" left="75%" top=0%>
+  <link rel="stylesheet" href="styleInfo.css" />
+</head>
+
+<body>
+  <button onclick="goToNextPage('gamepage.html')" id="back" class="custom-text">
+    Continue
+  </button>
+  <button onclick="goToNextPage('index.html')" id="back" class="custom-text">
+    Back
+  </button>
+  <p>
+  <h1 class="custom-font">
+    Introducing The Characters
+  </h1>
+    An influential man, Colonel Waters has been killed in this mansion. It is up to you to solve this mystery. Click on the characters to
+    learn more about them, keeping in mind what objects they have in their backpack, which will later help you solve this mystery. Continue to the game page to start your investigation, and remember you can always come back to this page. Good luck!<br>
+  <div id="suspect">
+    <h1 class="custom-font" id="suspectName">Suspect Name</h1>
+    <p id="suspectDescription">Suspect Description</p>
+    <p2>Belongings:</p2>
+    <ul id="objectsList"></ul>
+  </div>
+  </p>
+</body>
+
+</html>

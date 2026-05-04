@@ -1,0 +1,98 @@
+/* style for room 1 */
+
+/* #escape {
+  z-index: -1;
+  position: absolute;
+  top: 100px;
+  left: 100px;
+  width: 25%;
+} */
+
+.disappear {
+  cursor: pointer;
+}
+button {
+  font-size: 35px;
+  position: absolute;
+  z-index: 50;
+  color: whitesmoke;
+  background-color: sienna;
+}
+#bathroom {
+  margin: 0;
+  padding: 0;
+  size: cover;
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+}
+
+#towel {
+  position: absolute;
+  top: 60%;
+  left: 25%;
+  z-index: 100;
+}
+
+#roll {
+  position: absolute;
+  top: 60%;
+  left: 55%;
+  z-index: 100;
+}
+
+#mirror {
+  position: absolute;
+  top: 12%;
+  left: 25%;
+  z-index: 100;
+}
+
+#window {
+  position: absolute;
+  top: 12%;
+  left: 55%;
+  z-index: 100;
+}
+
+#back {
+  font-size: 35px;
+  position: absolute;
+  z-index: 50;
+  color: whitesmoke;
+  background-color: sienna;
+  padding: 5px 20px 3px 15px;
+}
+
+#room1Let {
+  font-size: 50px;
+  position: absolute;
+  z-index: 50;
+  color: white;
+  top: 15%;
+  left: 10%;
+}
+
+@font-face {
+  font-family: 'Kings';
+  src: url('Kings-Regular.ttf') format('truetype');
+}
+
+.custom-text {
+  font-family: 'Kings', sans-serif;
+}
+#directions {
+  left: 500px;
+}
+
+#scroll {
+  display: none; /* Initially hidden */
+  position: absolute;
+  top: 20%;
+  left: 35%;
+  z-index: 500;
+  padding: 10px;
+}

@@ -1,0 +1,82 @@
+/* style for room 3 */
+button {
+  font-size: 35px;
+  position: absolute;
+  z-index: 50;
+  color: whitesmoke;
+  background-color: sienna;
+}
+#study {
+  margin: 0;
+  padding: 0;
+  size: cover;
+  position: absolute;
+  z-index: -1;
+  top: 0;
+  left: 0;
+  height: 100%;
+  width: 100%;
+}
+
+#back {
+  font-size: 35px;
+  position: absolute;
+  z-index: 50;
+  color: whitesmoke;
+  background-color: sienna;
+  padding: 5px 20px 3px 15px;
+}
+
+img {
+  position: absolute;
+  z-index: 100;
+}
+
+#lamp {
+  left: 52%;
+  top: 60%;
+}
+
+#ink {
+  left: 55%;
+  top: 12%;
+}
+
+#plant {
+  left: 25%;
+  top: 12%;
+}
+
+#painting {
+  left: 25%;
+  top: 60%;
+}
+
+@font-face {
+  font-family: 'Kings';
+  src: url('Kings-Regular.ttf') format('truetype');
+}
+
+.custom-text {
+  font-family: 'Kings', sans-serif;
+}
+
+#room3Let {
+  font-size: 50px;
+  position: absolute;
+  z-index: 50;
+  color: white;
+  top: 15%;
+  left: 10%;
+}
+#directions {
+  left: 500px;
+}
+#scroll {
+  display: none; /* Initially hidden */
+  position: absolute;
+  top: 20%;
+  left: 35%;
+  z-index: 500;
+  padding: 10px;
+}

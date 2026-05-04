@@ -1,0 +1,51 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Game Page</title>
+  <!-- import the webpage's stylesheet -->
+  <link rel="stylesheet" href="stylegamepg.css" />
+
+  <!-- import the webpage's javascript file -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+
+  <!--
+    <h1>
+      Game Page
+    </h1>
+    -->
+  <p id="answer"> blah blah blah </p>
+
+  <button id="directions" class="custom-text">
+    Directions
+  </button>
+  <div id="scroll">
+    <img src="scroll1.png" width = "2500%">
+  </div>
+
+  <button onclick="enterCode()" class="custom-text" id="entercode">Enter Code</button>
+
+
+  <button onclick="goToNextPage('information.html')" class="custom-text" id="back">Back</button>
+
+  <div id="count"></div>
+
+
+
+  <!-- ------------------------------------------ ROOMS ------------------------------------------ -->
+
+  <img src="bathroom.jpeg" width="30%" id="bathroom">
+  <img src="kitchen.jpeg" width="30%" id="kitchen">
+  <img src="study.jpeg" width="30%" id="study">
+  <img src="library.jpeg" width="30%" id="library">
+  <img src="bedroom.jpeg" width="30%" id="bedroom">
+
+</body>
+
+</html>

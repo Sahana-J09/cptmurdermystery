@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+
+  <title>Murder Mystery</title>
+  <!-- import the webpage's stylesheet -->
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- import the webpage's javascript file -->
+  <script src="script.js" defer></script>
+</head>
+
+<body>
+  <img src="opening.jpeg" alt="background" id="background" width="100%" height="100%">
+  <h1 id = "title" class="custom-text">
+    Murder In The Mansion
+  </h1>
+  
+  <button id = "startgame" class = "custom-text" onclick="goToNextPage('information.html')" >
+    Start Game!
+  </button>
+</body>
+
+</html>
+
+
+<!-- 
+1. backstory page with backgrounds on each character, explanation of the murder
+- button to go to the backstory page on game page & start page
+- ai generate images of suspects and the murdered rich guy 
+- basic directions on what to do, backstory on the user's character (famous detective)
+
+2. figure out how to make images move with a mouse on the website (move things around to find the letter)
+- makes users active in the searching and finding the clue
+
+3. figure out prompt to enter escape route 
+- click button "enter code to escape room" which prompts you to enter.a 5-letter word 
+- if u get it wrong it tells you how many letters you got right 
+- error messages for not enough letters, physical limit on too many letters
+-->
